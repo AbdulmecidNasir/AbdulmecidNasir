@@ -29,7 +29,7 @@
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"><b> Languages and Tools:</b>
 </a> 
 <h1 align="center">Hi 👋, I'm Abdulmecid Nasir</h1>
-<h3 align="center">I'm 2nd year Computer Engineering student at Istanbul Topkapi University</h3>
+<h3 align="center">I'm 4th year Computer Engineering student at Istanbul Topkapi University</h3>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
