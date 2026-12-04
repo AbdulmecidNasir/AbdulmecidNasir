@@ -1,114 +1,162 @@
-<a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fgjbae1212%2Fhit-counter&count_bg=%23000000&title_bg=%23000000&icon=hugo.svg&icon_color=%23FFFFFF&title=Profile+Views+AbdulmecidNasir&edge_flat=false" align="right"/></a> 
-
-<br>
-<p align="center"><img src="https://i.imgur.com/A6bWGFl.gif"/>
-<img src="https://komarev.com/ghpvc/?username=AbdulmecidNasir&&style=plastics&&color=yellow" align="right"/> </p>
-
-<!-- <h2 align="center"> -->
-<!-- </h2>  -->
-
-
- Coder Uncle Pic
-<div id="header" align="left">
-<img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="300"/>
-
-
-
-<!-- yorum satiri
-<h2 dir="auto"><a id="user-content-necktie-about-me" class="anchor" aria-hidden="true" href="#necktie-about-me"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z">
-
-### </path></svg></a> About Me ✅ </h2>
--->
-
-
-<!-- %7C -> alttaki yaziya | eklememize yariyor -->
-![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%CC00FF&lines=Welcome+Abdulmecid+Nasir+Github+Profil)
-<!--   
-<h3 align="left">Skills: Java | C | C++ | Python | Kotlin | Git - GitHub | MSSQL | MySQL | </h3>
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" /> -->
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"><b> Languages and Tools:</b>
-</a> 
-<h1 align="center">Hi 👋, I'm Abdulmecid Nasir</h1>
-<h3 align="center">I'm 4th year Computer Engineering student at Istanbul Topkapi University</h3>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/abdulmecid nasir" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abdulmecid nasir" height="30" width="40" /></a>
-<a href="https://instagram.com/a.mecid_nasir" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="a.mecid_nasir" height="30" width="40" /></a>
+<!-- ═══════════════════════ HEADER (animated waving banner) ═══════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Abdulmecid%20Nasir&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineering%20Student%20%C2%B7%20Istanbul%20Topkapi%20University&descSize=18&descAlignY=58" width="100%" alt="header"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
-
-
- <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
- </p>
-
-<br>
-
- <div align="center"> 
+<!-- ═══════════════════════ TYPING ANIMATION ═══════════════════════ -->
+<p align="center">
+  <a href="https://github.com/AbdulmecidNasir">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=00F5FF&center=true&vCenter=true&width=760&height=60&lines=Hi+%F0%9F%91%8B+I'm+Abdulmecid+Nasir;4th+Year+Computer+Engineering+Student;C+%7C+C%2B%2B+%7C+Java+%7C+Kotlin+%7C+Python;I+turn+coffee+into+code+%E2%98%95;Welcome+to+my+GitHub+profile+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
-  <a href="https://www.linkedin.com/in/AbdulmecidNasir/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%23333?style=for-the-badge&logo=linkedin&logoColor=blue" target="_blank">
-  </a>
-  <a href = "mailto:abdumajidabdulkhaev@stu.topkapi.edu.tr">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=reed" target="_blank">
-  </a>
-  <a href="https://www.instagram.com/a.mecid_nasir/?hl=tr" target="_blank">
-   <img alt="Instagram" src="https://img.shields.io/badge/instagram-%23333?&style=for-the-badge&logo=instagram&logoColor=#E1306C "/>
-  </a>
+</p>
 
-
-</div>
-
- 
-![](./profile-3d-contrib/profile-night-rainbow.svg)
-
-![](https://github.com/BEPb/BEPb/raw/output/github-contribution-grid-snake.svg)
-
-<!-- 
-name: GitHub-Profile-3D-Contrib
-
-on:
-  schedule: # 03:00 JST == 18:00 UTC
-    - cron: "0 18 * * *"
-  workflow_dispatch:
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    name: generate-github-profile-3d-contrib
-    steps:
-      - uses: actions/checkout@v3
-      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-      - name: Commit & Push
-        run: |
-          git config user.name github-actions
-          git config user.email github-actions@github.com
-          git add -A .
-          git commit -m "generated"
-          git push
--->
-
-
-![](https://raw.githubusercontent.com/zouariste/corona-runner/gh-pages/assets/corona-runner.gif)
-
-
-
- <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920"/>
- 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="25"> <b>My Stats</b>
+<!-- ═══════════════════════ VISITOR COUNTER ═══════════════════════ -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AbdulmecidNasir&label=Profile%20Views&color=7B2FF7&style=for-the-badge" alt="Profile views"/>
+  <a href="https://github.com/AbdulmecidNasir?tab=followers"><img src="https://img.shields.io/github/followers/AbdulmecidNasir?style=for-the-badge&logo=github&color=00B4D8&labelColor=0D1117" alt="Followers"/></a>
+  <a href="https://github.com/AbdulmecidNasir?tab=repositories"><img src="https://img.shields.io/github/stars/AbdulmecidNasir?style=for-the-badge&logo=github&color=F72585&labelColor=0D1117&label=Stars" alt="Stars"/></a>
+</p>
 
 <p align="center">
-  <img height="150" width="150" src="WEBP/left.webp">
-  <img align="center" src="http://github-readme-streak-stats.herokuapp.com?user=hanzelkaraagac&theme=dark&background=000000"/>
-  <img height="150" width="150" src="WEBP/right.webp">
+  <img src="https://i.imgur.com/A6bWGFl.gif" alt="animation"/>
 </p>
-<!-- [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=hanzelkaraagac&theme=dark&background=000000)](https://git.io/streak-stats) -->
 
+<!-- ═══════════════════════ ABOUT ME ═══════════════════════ -->
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="25"> <b>About Me</b>
 
+<table align="center">
+  <tr>
+    <td align="center" width="320">
+      <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="300" alt="coder"/>
+    </td>
+    <td>
+      <h3>👋 Hello, world!</h3>
+      <ul>
+        <li>🎓 I'm a <b>4th-year Computer Engineering</b> student at <b>Istanbul Topkapi University</b></li>
+        <li>💻 I enjoy solving problems with <b>C, C++, Java, Kotlin and Python</b></li>
+        <li>🗄️ I work with databases: <b>MSSQL</b> and <b>MySQL</b></li>
+        <li>🌱 I'm always learning, building and improving</li>
+        <li>📫 Let's connect, I'm open to new ideas and collaborations!</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-[![Github Badge](https://img.shields.io/badge/-Github-000?style=quare&labelColor=000&logo=Github&logoColor=white&link=link)](https://github.com/AbdulmecidNasir)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3&section=header" width="100%" alt="divider"/>
+</p>
+
+<!-- ═══════════════════════ SKILLS ═══════════════════════ -->
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"> <b>Languages and Tools</b>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,kotlin,py,mysql,git,github&perline=8&theme=dark" alt="skills"/>
+  <br/>
+  <img src="https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="MSSQL"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3&section=header" width="100%" alt="divider"/>
+</p>
+
+<!-- ═══════════════════════ CONNECT ═══════════════════════ -->
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25"> <b>Connect With Me</b>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/AbdulmecidNasir/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:abdumajidabdulkhaev@stu.topkapi.edu.tr">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.instagram.com/a.mecid_nasir/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="https://github.com/AbdulmecidNasir" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3&section=header" width="100%" alt="divider"/>
+</p>
+
+<!-- ═══════════════════════ 3D CONTRIBUTIONS ═══════════════════════
+     Generated by .github/workflows/3d-contrib.yml (run it once from the Actions tab) -->
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="25"> <b>My Contributions in 3D</b>
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+</p>
+
+<!-- ═══════════════════════ SNAKE GAME ═══════════════════════
+     Generated by .github/workflows/snake.yml (run it once from the Actions tab) -->
+## 🐍 <b>Snake Eating My Contributions</b>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbdulmecidNasir/AbdulmecidNasir/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbdulmecidNasir/AbdulmecidNasir/output/github-snake.svg"/>
+    <img alt="snake" src="https://raw.githubusercontent.com/AbdulmecidNasir/AbdulmecidNasir/output/github-snake-dark.svg" width="100%"/>
+  </picture>
+</p>
+
+<!-- ═══════════════════════ GAME: CORONA RUNNER ═══════════════════════ -->
+## 🎮 <b>Mini Game: Corona Runner</b>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/zouariste/corona-runner/gh-pages/assets/corona-runner.gif" alt="corona runner" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3&section=header" width="100%" alt="divider"/>
+</p>
+
+<!-- ═══════════════════════ STATS ═══════════════════════ -->
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="25"> <b>My Stats</b>
+
+<!-- If you do NOT have the WEBP/left.webp and WEBP/right.webp files in this repo, delete those two <img> lines. -->
+<p align="center">
+  <img height="150" width="150" src="WEBP/left.webp" alt=""/>
+  <img height="170" src="https://streak-stats.demolab.com/?user=AbdulmecidNasir&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5FF&fire=FF6B35&currStreakLabel=00F5FF" alt="GitHub Streak"/>
+  <img height="150" width="150" src="WEBP/right.webp" alt=""/>
+</p>
+
+<p align="center">
+  <img height="190" src="https://github-readme-stats.vercel.app/api?username=AbdulmecidNasir&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats"/>
+  <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulmecidNasir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8" alt="Top Languages"/>
+</p>
+
+<!-- ═══════════════════════ ACTIVITY GRAPH ═══════════════════════ -->
+## 📈 <b>Contribution Activity</b>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AbdulmecidNasir&theme=tokyo-night&bg_color=0D1117&hide_border=true&area=true&custom_title=Abdulmecid%20Nasir%27s%20Contribution%20Graph" width="100%" alt="Activity graph"/>
+</p>
+
+<!-- ═══════════════════════ TROPHIES ═══════════════════════ -->
+## 🏆 <b>Trophies</b>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=AbdulmecidNasir&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12" alt="Trophies"/>
+</p>
+
+<!-- ═══════════════════════ PINNED PROJECTS (optional) ═══════════════════════
+     Remove the comment markers and replace REPO_NAME with your repository names.
+
+## 📌 <b>Featured Projects</b>
+
+<p align="center">
+  <a href="https://github.com/AbdulmecidNasir/REPO_NAME_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AbdulmecidNasir&repo=REPO_NAME_1&theme=tokyonight&hide_border=true&bg_color=0D1117"/></a>
+  <a href="https://github.com/AbdulmecidNasir/REPO_NAME_2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AbdulmecidNasir&repo=REPO_NAME_2&theme=tokyonight&hide_border=true&bg_color=0D1117"/></a>
+</p>
+-->
+
+<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1500&color=7B2FF7&center=true&vCenter=true&width=600&height=30&lines=Thanks+for+visiting+my+profile+%E2%9D%A4%EF%B8%8F;Keep+coding%2C+keep+growing+%F0%9F%9A%80" alt="footer typing"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=footer" width="100%" alt="footer"/>
+</p>
