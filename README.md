@@ -1,6 +1,6 @@
 <!-- ═══════════════════════ HEADER (animated waving banner) ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Abdulmecid%20Nasir&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineering%20Student%20%C2%B7%20Istanbul%20Topkapi%20University&descSize=18&descAlignY=58" width="100%" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Abdulmecid%20Nasir&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineering%20Student%20%C2%&descSize=18&descAlignY=58" width="100%" alt="header"/>
 </p>
 
 <!-- ═══════════════════════ TYPING ANIMATION ═══════════════════════ -->
@@ -32,7 +32,7 @@
     <td>
       <h3>👋 Hello, world!</h3>
       <ul>
-        <li>🎓 I'm a <b>4th-year Computer Engineering</b> student at <b>Istanbul Topkapi University</b></li>
+        <li>🎓 I'm a <b>4th-year Computer Engineering</li>
         <li>💻 I enjoy solving problems with <b>C, C++, Java, Kotlin and Python</b></li>
         <li>🗄️ I work with databases: <b>MSSQL</b> and <b>MySQL</b></li>
         <li>🌱 I'm always learning, building and improving</li>
