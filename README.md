@@ -1,6 +1,6 @@
 <!-- ═══════════════════════ HEADER (animated waving banner) ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Abdulmecid%20Nasir&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineering%20Student%20%C2%&descSize=18&descAlignY=58" width="100%" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Abdulmecid%20Nasir&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineer&descSize=18&descAlignY=58" width="100%" alt="header"/>
 </p>
 
 <!-- ═══════════════════════ TYPING ANIMATION ═══════════════════════ -->
